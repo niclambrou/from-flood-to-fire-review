@@ -1,0 +1,7 @@
+search=( wildfire OR "wild fire" OR bushfire OR "wildland-urban interface" OR "wildland urban interface" OR flood OR hurricane OR "tropical cyclone" OR "storm surge" OR "natural disaster" OR "natural hazard" ) AND ( insurance OR insured OR uninsured OR underinsured OR underinsurance OR "FAIR plan" OR "insurer of last resort" OR "residual market" OR nonrenewal OR "non-renewal" OR NFIP OR "National Flood Insurance" ) AND ( rebuilding OR reconstruction OR "housing recovery" OR "home values" OR "house prices" OR "home prices" OR "property values" OR "housing market" OR "property sales" OR "home sales" OR "real estate" OR mortgage OR delinquency OR foreclosure OR homeownership OR "home ownership" OR displacement OR relocation OR migration OR buyout OR "managed retreat" OR "manufactured housing" OR "mobile home" OR "housing supply" OR "housing tenure" OR "land tenure" )
+filter=publication_year:2000-2026,language:en,type:article|review|preprint|report
+
+OpenAlex accepts boolean queries only in its general search parameter, which also
+covers full text. openalex_search.py runs the query once per hazard term, then keeps
+only records whose title or abstract contains a term from each block, matching the
+title-and-abstract scope of the Scopus and Web of Science searches.

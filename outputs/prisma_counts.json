@@ -1,0 +1,66 @@
+{
+  "original_search_assessed": 178,
+  "original_search": {
+    "I": 31,
+    "U": 11,
+    "X": 136
+  },
+  "update_search": {
+    "I": 45,
+    "U": 23,
+    "X": 1067
+  },
+  "update_search_by_file": {
+    "screening_openalex.csv": {
+      "I": 29,
+      "U": 15,
+      "X": 746
+    },
+    "screening_scopus_wos.csv": {
+      "I": 16,
+      "U": 8,
+      "X": 321
+    }
+  },
+  "update_title_excluded": 808,
+  "update_abstract_assessed": 304,
+  "other_methods": {
+    "U": 21,
+    "X": 1,
+    "DUP": 20
+  },
+  "full_text_needed": 0,
+  "full_text": {
+    "assessed": 55,
+    "from_databases": 34,
+    "from_other_methods": 21,
+    "included": 15,
+    "included_from_other_methods": 4,
+    "excluded": 40,
+    "reasons": {
+      "NOTINS": 24,
+      "PRIORREVIEW": 1,
+      "NOHOUS": 4,
+      "TYPE": 3,
+      "INSOUT": 3,
+      "DUP": 2,
+      "NONUS": 3
+    }
+  },
+  "exclusion_reasons": {
+    "INSOUT": 39,
+    "NOTINS": 138,
+    "NOHOUS": 250,
+    "NONUS": 444,
+    "PSY": 13,
+    "ENG": 92,
+    "NONPROP": 76,
+    "TYPE": 123,
+    "COMM": 20,
+    "DATE": 1,
+    "PRIORREVIEW": 1,
+    "DUP": 6
+  },
+  "included_in_this_summary": 91,
+  "provisional_included": false
+}

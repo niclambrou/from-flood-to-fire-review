@@ -1,0 +1,13 @@
+reason_code,meaning,title_abstract,full_text
+NONUS,Outside the United States (review scope is US only),444,3
+NOHOUS,No housing or property-market outcome,250,4
+NOTINS,Insurance is not a central variable,138,24
+TYPE,"Excluded publication type (book, chapter, conference paper, dissertation, editorial)",123,3
+ENG,Engineering or physical modeling with no social science or housing application,92,0
+NONPROP,"Non-property insurance (health, crop, life, marine)",76,0
+INSOUT,"Insurance is the outcome (purchase, take-up, coverage choice), not an explanatory or contextual variable",39,3
+COMM,Commercial property only,20,0
+PSY,Psychosocial outcome with insurance only as a covariate,13,0
+DUP,Another version (working paper or preprint) of a record already screened,6,2
+DATE,Published before 2000,1,0
+PRIORREVIEW,"Prior or overlapping review; engaged in the text, not counted in the corpus",1,1

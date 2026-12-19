@@ -1,0 +1,4 @@
+database,date_run,query_file,records_found,exported_file,notes
+Scopus,,queries/scopus.txt,,,
+Web of Science,,queries/web_of_science.txt,,,
+OpenAlex,,queries/openalex.txt,,,"records_found = number in the filtered file"

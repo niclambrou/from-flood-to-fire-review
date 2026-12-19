@@ -1,0 +1,22 @@
+{
+  "identified_by_source": {
+    "Scopus": 495,
+    "Web of Science": 561,
+    "OpenAlex": 854
+  },
+  "identified_total": 1910,
+  "unique_after_deduplication": 1218,
+  "duplicates_removed": 692,
+  "already_screened": 873,
+  "already_screened_by_file": {
+    "screening_openalex": 790,
+    "screening_openalex_firstpass": 5,
+    "screening_coder1": 78
+  },
+  "new_to_screen": 345,
+  "new_by_source": {
+    "Web of Science": 169,
+    "Scopus; Web of Science": 106,
+    "Scopus": 70
+  }
+}

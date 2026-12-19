@@ -1,0 +1,8 @@
+data/raw/
+work/
+data/derived/to_screen.xlsx
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env

@@ -1,0 +1,17 @@
+{
+  "stage": "full text",
+  "n_double_screened": 55,
+  "percent_agreement": 83.6,
+  "cohens_kappa": 0.626,
+  "confusion_coder1_rows": {
+    "I": {
+      "I": 13,
+      "X": 2
+    },
+    "X": {
+      "I": 7,
+      "X": 33
+    }
+  },
+  "same_reason_when_both_exclude": "25 of 33"
+}
